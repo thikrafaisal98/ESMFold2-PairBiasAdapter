@@ -251,14 +251,6 @@ ESMFold2-PairBiasAdapter/
 
 The directory names above describe the recommended organization. They should be adjusted to match the actual files uploaded to this repository.
 
-## Installation
-
-Clone the repository:
-
-```bash
-git clone [GITHUB_REPOSITORY_URL]
-cd ESMFold2-PairBiasAdapter
-```
 
 Create and activate a Python environment:
 
