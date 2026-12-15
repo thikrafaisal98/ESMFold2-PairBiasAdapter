@@ -236,32 +236,17 @@ ESMFold2-PairBiasAdapter/
 │
 ├── README.md
 │
-├── code/
-│   ├── data_preprocessing/
-│   ├── model/
-│   ├── training/
-│   ├── inference/
-│   └── evaluation/
+├── ESMFold2 Adaptation for Protein Complex Prediction.ipynb
+|
 │
-├── checkpoints/
-│   └── pairbias_adapter/
+├── pairbias_adapter_best.pt
+│   
 │
 ├── data/
 │   └── splits/
-│       ├── train_ids.txt
-│       ├── validation_ids.txt
-│       └── test_ids.txt
+│       ├── train_validation_ids.txt
+│       ├── test_ids.txt
 │
-├── results/
-│   ├── training/
-│   ├── validation/
-│   └── external_test/
-│
-├── configs/
-│
-├── requirements.txt
-│
-└── LICENSE
 ```
 
 The directory names above describe the recommended organization. They should be adjusted to match the actual files uploaded to this repository.
