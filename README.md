@@ -304,21 +304,6 @@ The random seeds used in the matched-seed evaluation are:
 
 For reproducibility, the released scripts and configurations should preserve the preprocessing criteria, model settings, dataset partitions, and evaluation procedures described in the paper.
 
-## Code and Data Availability
-
-The source code, trained PairBiasAdapter checkpoint, and dataset split identifiers are intended to be made available through this repository.
-
-The repository will contain:
-
-- Model adaptation and training code.
-- Inference and evaluation scripts.
-- The trained PairBiasAdapter checkpoint.
-- Training, validation, and external-test identifier lists.
-- Configuration files and instructions for reproducing the experiments.
-
-Experimental PDB structures are identified through their corresponding accession identifiers. Users should obtain the original structural files from the RCSB PDB and comply with the applicable data-use conditions.
-
-**Repository URL:** [INSERT PUBLIC GITHUB REPOSITORY URL]
 
 ## Limitations
 
@@ -332,24 +317,3 @@ This study has several limitations:
 - Component-wise architectural ablations and comparisons with alternative adaptation strategies were not performed.
 - The observed DockQ differences were small and not statistically significant.
 
-Consequently, the results establish the feasibility of the proposed adaptation procedure but do not demonstrate a statistically reliable improvement in protein complex structure prediction.
-
-## Citation
-
-If you use this repository in your research, please cite the associated research paper:
-
-```text
-[INSERT FINAL PUBLICATION CITATION]
-```
-
-## Acknowledgements
-
-This research uses the pretrained ESMFold2.1 model provided by Biohub and experimentally determined protein structures available through the Research Collaboratory for Structural Bioinformatics Protein Data Bank (RCSB PDB).
-
-Please refer to the original model and data resources when using their respective materials.
-
-## License
-
-[INSERT THE LICENSE SELECTED FOR THIS REPOSITORY]
-
-The license of this repository does not supersede the licenses or terms of use associated with the pretrained ESMFold2.1 model, external datasets, or third-party resources.
